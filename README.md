@@ -40,4 +40,5 @@ English · French · Persian
 ## Socials 
 
 Linkedin => www.linkedin.com/in/anisa-hashemi
+
 Instagram => @anix.hs 
